@@ -89,3 +89,11 @@ A cable clip that opens and shuts again, so adding a cable makes no trash.
 **[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/010-reopener-cable-tie/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/010-reopener-cable-tie/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/010-reopener-cable-tie/3d-print-files.zip)** · [See the 7 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/010-reopener-cable-tie/stl)
 
 ![Blueprint of Reopener](010-reopener-cable-tie/blueprint.png)
+
+## 011 Corner Roller
+
+A short post with a turning roller that you push into the soil at the corner of a bed, so the hose bends in a wide curve.
+
+**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/3d-print-files.zip)** · [See the 7 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/011-corner-roller-garden-hose/stl)
+
+![Blueprint of Corner Roller](011-corner-roller-garden-hose/blueprint.png)
