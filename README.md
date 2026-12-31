@@ -76,9 +76,9 @@ A shopping cart front caster with the swivel pin moved forward, so the wheel tra
 
 ## 009 End Lock
 
-A small clip that holds both ends of a charging cable, so the cable is a closed loop with no free end.
+A small clip that holds both ends of a charging cable, so the cable is a ring with no loose end.
 
-**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/009-end-lock-cable-clip/blueprint.pdf)**
+**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/009-end-lock-cable-clip/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/009-end-lock-cable-clip/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/009-end-lock-cable-clip/3d-print-files.zip)** · [See the 3 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/009-end-lock-cable-clip/stl)
 
 ![Blueprint of End Lock](009-end-lock-cable-clip/blueprint.png)
 
