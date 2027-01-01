@@ -68,9 +68,9 @@ Four burners in a square, four knobs in the same square.
 
 ## 008 Straight Line
 
-A shopping cart front caster with the swivel pin moved forward, so the wheel trails behind it.
+A hand-sized test cart: one fork with three axle holes, to compare a short and a long trail of a swivel wheel.
 
-**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/008-straight-line-shopping-cart/blueprint.pdf)**
+**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/008-straight-line-shopping-cart/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/008-straight-line-shopping-cart/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/008-straight-line-shopping-cart/3d-print-files.zip)** · [See the 5 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/008-straight-line-shopping-cart/stl)
 
 ![Blueprint of Straight Line](008-straight-line-shopping-cart/blueprint.png)
 
