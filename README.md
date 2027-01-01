@@ -97,3 +97,19 @@ A short post with a turning roller that you push into the soil at the corner of 
 **[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/011-corner-roller-garden-hose/3d-print-files.zip)** · [See the 7 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/011-corner-roller-garden-hose/stl)
 
 ![Blueprint of Corner Roller](011-corner-roller-garden-hose/blueprint.png)
+
+## 012 Long Bite
+
+A clothespin with one loose jaw, so both ridged jaws lie flat on thin and on thick cloth.
+
+**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/012-long-bite-clothespin/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/012-long-bite-clothespin/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/012-long-bite-clothespin/3d-print-files.zip)** · [See the 4 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/012-long-bite-clothespin/stl)
+
+![Blueprint of Long Bite](012-long-bite-clothespin/blueprint.png)
+
+## 013 End Keeper
+
+A holder for a tape roll with a ribbed lip beside it, where the free end of the tape waits in the air.
+
+**[Blueprint (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/013-end-keeper-tape-roll/blueprint.pdf)** · **[Assembly guide (PDF)](https://github.com/part0dev/flaw-first-free-files/raw/main/013-end-keeper-tape-roll/assembly-guide.pdf)** · **[3D print files (ZIP)](https://github.com/part0dev/flaw-first-free-files/raw/main/013-end-keeper-tape-roll/3d-print-files.zip)** · [See the 3 parts in 3D](https://github.com/part0dev/flaw-first-free-files/tree/main/013-end-keeper-tape-roll/stl)
+
+![Blueprint of End Keeper](013-end-keeper-tape-roll/blueprint.png)
